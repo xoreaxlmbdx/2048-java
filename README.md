@@ -40,7 +40,7 @@ Theme configuration:
 ![Theme configuration](assets/themeConfiguration.png)
 
 > [!NOTE]  
-> To edit the theme, go to `File/Settings/Open theme configuration`.<br> To choose the default theme, select it in the combo box at the top, then click **Reset theme**;
+> To edit the theme, go to `Game/Settings/Open theme configuration`.<br> To choose the default theme, select it in the combo box at the top, then click **Reset theme**;
 
 ## Editor
 
